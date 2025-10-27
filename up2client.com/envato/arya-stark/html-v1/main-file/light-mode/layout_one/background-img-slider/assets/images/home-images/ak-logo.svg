@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Transparent SVG logo: red mark with a dark 'K' for contrast on white backgrounds. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140" role="img" aria-label="Asante Kelvin logo">
+  <!-- Red rounded triangle (A-like) -->
+  <path d="M100 10 L174 120 A6 6 0 0 1 169 128 L31 128 A6 6 0 0 1 26 120 L100 10 Z" fill="#e31b23"/>
+  <!-- Dark K to the right overlapping the triangle for contrast on white -->
+  <g transform="translate(40,0)">
+    <text x="92" y="104" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="96" fill="#0f1416">K</text>
+  </g>
+  <!-- If you prefer another color for the 'K', provide a hex code and I will update it. -->
+</svg>

@@ -1,0 +1,13 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 22 Oct 2025 01:15:54 at https://up2client.com/envato/arya-stark/html-v1/main-file/light-mode/layout_one/background-img-slider/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://up2client.com/envato/arya-stark/html-v1/main-file/light-mode/layout_one/background-img-slider/index.html -O1 "C:\Users\user\Desktop\Abusua\posonal portfolio" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+01:16:59	Warning: 	Warning: store application/octet-stream without scan: C:/Users/user/Desktop/Abusua/posonal portfolio/up2client.com/envato/arya-stark/html-v1/main-file/light-mode/layout_one/background-img-slider/assets/images/svg/content-svg.svg
+01:16:59	Warning: 	Warning: store application/octet-stream without scan: C:/Users/user/Desktop/Abusua/posonal portfolio/up2client.com/envato/arya-stark/html-v1/main-file/light-mode/layout_one/background-img-slider/assets/images/svg/vimeo-svg.svg
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 6 seconds : 108 links scanned, 107 files written (4238833 bytes overall) [3649967 bytes received at 55302 bytes/sec], 808031 bytes transferred using HTTP compression in 17 files, ratio 23%, 15.4 requests per connection
+(No errors, 2 warnings, 0 messages)
